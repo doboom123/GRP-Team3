@@ -78,7 +78,7 @@ const float Kp_pos = 15;       // proportional gain
 const float Kp_vel = 2;
 
 
-float turnVoltLimit  = 5.0;  // V clamp while turning (was 2.0; raised to get past motor deadband)
+float turnVoltLimit  = 4.5;  // V clamp while turning (was 2.0; raised to get past motor deadband)
 const float driveVoltLimit = 8.0;  // V clamp while driving
 
 
@@ -162,7 +162,6 @@ void seekState(){
 
 void turnState(){
   if (movementDone){
-        turnVoltLimit = 5.0;
         movementDone = false;
       }
       // each wheel travels an arc of (D/2)*phi  ->  wheel angle = D*phi/(2r)
@@ -216,7 +215,12 @@ void zeroState(){
       }
       delay(200); //------------------------------------------fix this with internal timer--------------------------------
       if(foundMarker){
+        if (receivedDistance < 150){
         desiredDistance = receivedDistance - 25;
+        }
+        else {
+          desiredDistance = receivedDistance - 35;
+        }
 
         desiredDistance = desiredDistance / 100;
 
