@@ -8,7 +8,10 @@ This is the repository for Group 3 in seed lab.
 
 1. **Demo3**
  ```bash
-The Demo3 folder holds all of our important Demo3 files. In that file, we have Demo3.ino, which contains all the Arduino code. In there, we have a new state machine which includes a series of events for which the robot should adapt. The Final Demo CV file holds all of the CV Python code. In there, we have distance detection, where it would block out any distance greater than 6 feet. We also have color detection, where it detects and reports on the color next to the marker, allowing the robot to turn in the correct direction.
+The Demo3 folder holds all of our important Demo3 files. In that file, we have Demo3.ino, which contains all the Arduino code.
+In there, we have a new state machine which includes a series of events for which the robot should adapt. The Final Demo CV file holds all of the CV Python code.
+In there, we have distance detection, where it would block out any distance greater than 6 feet. We also have color detection, where it detects and reports
+on the color next to the marker, allowing the robot to turn in the correct direction.
  ```
 
 
