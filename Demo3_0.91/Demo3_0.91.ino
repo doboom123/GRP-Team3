@@ -2,17 +2,18 @@
 #define MY_ADDR 8
 
 
-// 09/25/2026
+// 12/01/2026
 // Derrick Scott Joao Vitor Peclat Fayad Bode Lamb
 //
 // Turn in place by desiredPhi, then drive desiredDistance.
 // Right wheel = index 0, left wheel = index 1.
 //
-// // This code now uses a statemachine to define what the Robot should be doing at any moment.
-// The turnign state allows it to turn, the zeroing state resets all the variables, and the
+// This code now uses a statemachine to define what the Robot should be doing at any moment.
+// The Turning state allows it to turn, the zeroing state resets all the variables, and the
 // drive state moves the robot a certain distance. There is also a voltage trimming module
-// that allows for the wheels to be synced up and turn at the same rate
-//
+// that allows for the wheels to be synced up and turn at the same rate. 
+// All states transition through the zeroing state, and the robot is directed to the next state
+// based on information from the camera and if we are within position tolerance.
 //
 //
 
